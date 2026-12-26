@@ -1,0 +1,125 @@
+[
+  {
+    "id": "8c692591edc6148c",
+    "date": "2026-12-26",
+    "title": "Peter Yang: My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off...",
+    "title_zh": "",
+    "summary": "Follow Builders 记录到 Peter Yang（@petergyang） 在 X 上的最新动态。简介：Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6。要点：1. My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life. I think anyone who's agent pill... 2. Here are all 35 tips from my free Claude Code video course. My biggest realization is that verifying the work and clearly defining what done looks like are the most important step... 3. I figured out how to get ChatGPT (or another ot...",
+    "company": "OpenAI",
+    "product": "X / @petergyang",
+    "category": "模型更新",
+    "tags": [
+      "Builder 观点",
+      "X",
+      "模型更新",
+      "产品功能",
+      "Agent",
+      "多模态",
+      "开发者工具"
+    ],
+    "importance": "High",
+    "credibility": "community",
+    "source_name": "Follow Builders / @petergyang",
+    "source_url": "https://x.com/petergyang/status/2136690975393407070",
+    "published_at": "2026-12-26T13:10:00+08:00",
+    "fetched_at": "2026-12-26T14:58:28.029426+08:00",
+    "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Peter Yang\", \"handle\": \"petergyang\", \"bio\": \"Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6\", \"tweets\": [{\"id\": \"2136690975393407070\", \"text\": \"My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.\\n\\nI think anyone who's agent pilled should do this.\", \"createdAt\": \"2026-12-26T05:10:00.000Z\", \"url\": \"https://x.com/petergyang/status/2136690975393407070\", \"likes\": 64, \"retweets\": 0, \"replies\": 20, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2136628100087882236\", \"text\": \"Here are all 35 tips from my free Claude Code video course.\\n\\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.\\n\\n📌 Watch me use all 35 tips to build a real app in my free 30-minute course here: https://t.co/qU0QXBxwtd\", \"createdAt\": \"2026-12-26T01:00:10.000Z\", \"url\": \"https://x.com/petergyang/status/2136628100087882236\", \"likes\": 104, \"retweets\": 7, \"replies\": 30, \"isQuote\": true, \"quotedTweetId\": \"2136576421732782412\"}, {\"id\": \"2136588060007833946\", \"text\": \"I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\\n\\n1. Connect your phone via cable to your laptop\\n2. Make sure it's unlocked\\n3. Paste the prompt below: https://t.co/DsGxTrtiVt\", \"createdAt\": \"2026-12-25T22:21:04.000Z\", \"url\": \"https://x.com/petergyang/status/2136588060007833946\", \"likes\": 18, \"retweets\": 1, \"replies\": 3, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2136690975393407070\", \"text\": \"My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.\\n\\nI think anyone who's agent pilled should do this.\", \"createdAt\": \"2026-12-26T05:10:00.000Z\", \"url\": \"https://x.com/petergyang/status/2136690975393407070\", \"likes\": 64, \"retweets\": 0, \"replies\": 20, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2136628100087882236\", \"text\": \"Here are all 35 tips from my free Claude Code video course.\\n\\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.\\n\\n📌 Watch me use all 35 tips to build a real app in my free 30-minute course here: https://t.co/qU0QXBxwtd\", \"createdAt\": \"2026-12-26T01:00:10.000Z\", \"url\": \"https://x.com/petergyang/status/2136628100087882236\", \"likes\": 104, \"retweets\": 7, \"replies\": 30, \"isQuote\": true, \"quotedTweetId\": \"2136576421732782412\"}, {\"id\": \"2136588060007833946\", \"text\": \"I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\\n\\n1. Connect your phone via cable to your laptop\\n2. Make sure it's unlocked\\n3. Paste the prompt below: https://t.co/DsGxTrtiVt\", \"createdAt\": \"2026-12-25T22:21:04.000Z\", \"url\"...",
+    "is_manual_input": false,
+    "is_duplicate": false,
+    "duplicate_of": "",
+    "is_verified": true,
+    "needs_follow_up": false,
+    "analysis": "初步判断：Agent 相关讨论正在从“模型能不能做”转向“如何嵌入个人和企业工作流”。",
+    "why_it_matters": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。",
+    "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+    "secondary_sources": [
+      {
+        "source_name": "@petergyang",
+        "source_url": "https://x.com/petergyang/status/2136628100087882236",
+        "credibility": "community"
+      },
+      {
+        "source_name": "@petergyang",
+        "source_url": "https://x.com/petergyang/status/2136588060007833946",
+        "credibility": "community"
+      }
+    ],
+    "multi_source": false,
+    "source_platform": "follow-builders",
+    "source_kind": "builder_x"
+  },
+  {
+    "id": "53b8d482d6ef817e",
+    "date": "2026-12-26",
+    "title": "Garry Tan: The agent swarm *can* fix itself with the right prompting https://t.co/LRRYMapGFZ",
+    "title_zh": "",
+    "summary": "Follow Builders 记录到 Garry Tan（@garrytan） 在 X 上的最新动态。简介：President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop。要点：1. The agent swarm *can* fix itself with the right prompting https://t.co/LRRYMapGFZ 2. Simple prompt for your agent swarm: Rate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of...",
+    "company": "Builder Ecosystem",
+    "product": "X / @garrytan",
+    "category": "Agent",
+    "tags": [
+      "Builder 观点",
+      "X",
+      "Agent"
+    ],
+    "importance": "High",
+    "credibility": "community",
+    "source_name": "Follow Builders / @garrytan",
+    "source_url": "https://x.com/garrytan/status/2136540637625475343",
+    "published_at": "2026-12-26T03:12:37+08:00",
+    "fetched_at": "2026-12-26T14:58:28.029793+08:00",
+    "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Garry Tan\", \"handle\": \"garrytan\", \"bio\": \"President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop\", \"tweets\": [{\"id\": \"2136542648873943269\", \"text\": \"Kind of like this one https://t.co/DgD9IE2pST\", \"createdAt\": \"2026-12-25T19:20:37.000Z\", \"url\": \"https://x.com/garrytan/status/2136542648873943269\", \"likes\": 13, \"retweets\": 0, \"replies\": 3, \"isQuote\": true, \"quotedTweetId\": \"2136540987048747041\"}, {\"id\": \"2136540637625475343\", \"text\": \"The agent swarm *can* fix itself with the right prompting\\n\\nhttps://t.co/LRRYMapGFZ\", \"createdAt\": \"2026-12-25T19:12:37.000Z\", \"url\": \"https://x.com/garrytan/status/2136540637625475343\", \"likes\": 17, \"retweets\": 1, \"replies\": 3, \"isQuote\": true, \"quotedTweetId\": \"2136540370943246390\"}, {\"id\": \"2136540370943246390\", \"text\": \"Simple prompt for your agent swarm:\\n\\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \\n\\nIf it's not a 10, why is it not a 10 and what can we do about it?\\n\\nHere's what mine just said\", \"createdAt\": \"2026-12-25T19:11:34.000Z\", \"url\": \"https://x.com/garrytan/status/2136540370943246390\", \"likes\": 744, \"retweets\": 45, \"replies\": 203, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2136540637625475343\", \"text\": \"The agent swarm *can* fix itself with the right prompting\\n\\nhttps://t.co/LRRYMapGFZ\", \"createdAt\": \"2026-12-25T19:12:37.000Z\", \"url\": \"https://x.com/garrytan/status/2136540637625475343\", \"likes\": 17, \"retweets\": 1, \"replies\": 3, \"isQuote\": true, \"quotedTweetId\": \"2136540370943246390\"}, {\"id\": \"2136540370943246390\", \"text\": \"Simple prompt for your agent swarm:\\n\\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \\n\\nIf it's not a 10, why is it not a 10 and what can we do about it?\\n\\nHere's what mine just said\", \"createdAt\": \"2026-12-25T19:11:34.000Z\", \"url\": \"https://x.com/garrytan/status/2136540370943246390\", \"likes\": 744, \"retweets\": 45, \"replies\": 203, \"isQuote\": false, \"quotedTweetId\": null}]}",
+    "is_manual_input": false,
+    "is_duplicate": false,
+    "duplicate_of": "",
+    "is_verified": true,
+    "needs_follow_up": false,
+    "analysis": "初步判断：Agent 相关讨论正在从“模型能不能做”转向“如何嵌入个人和企业工作流”。",
+    "why_it_matters": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。",
+    "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+    "secondary_sources": [
+      {
+        "source_name": "@garrytan",
+        "source_url": "https://x.com/garrytan/status/2136540370943246390",
+        "credibility": "community"
+      }
+    ],
+    "multi_source": false,
+    "source_platform": "follow-builders",
+    "source_kind": "builder_x"
+  },
+  {
+    "id": "7b5f596fac93c119",
+    "date": "2026-12-26",
+    "title": "Aditya Agarwal: This is such an amazing attitude towards the Math progress via AI. I hope all the leading scientists feel thi...",
+    "title_zh": "",
+    "summary": "Follow Builders 记录到 Aditya Agarwal（@adityaag） 在 X 上的最新动态。简介：General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad。要点：1. This is such an amazing attitude towards the Math progress via AI. I hope all the leading scientists feel this way. https://t.co/gSs41TTaFA",
+    "company": "Builder Ecosystem",
+    "product": "X / @adityaag",
+    "category": "Builder 观点",
+    "tags": [
+      "Builder 观点",
+      "X",
+      "生态合作"
+    ],
+    "importance": "Low",
+    "credibility": "community",
+    "source_name": "Follow Builders / @adityaag",
+    "source_url": "https://x.com/adityaag/status/2136624967940997292",
+    "published_at": "2026-12-26T08:47:43+08:00",
+    "fetched_at": "2026-12-26T14:58:28.030290+08:00",
+    "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Aditya Agarwal\", \"handle\": \"adityaag\", \"bio\": \"General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad\", \"tweets\": [{\"id\": \"2136624967940997292\", \"text\": \"This is such an amazing attitude towards the Math progress via AI. \\n\\nI hope all the leading scientists feel this way.\\n\\nhttps://t.co/gSs41TTaFA\", \"createdAt\": \"2026-12-26T00:47:43.000Z\", \"url\": \"https://x.com/adityaag/status/2136624967940997292\", \"likes\": 12, \"retweets\": 0, \"replies\": 1, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2136624967940997292\", \"text\": \"This is such an amazing attitude towards the Math progress via AI. \\n\\nI hope all the leading scientists feel this way.\\n\\nhttps://t.co/gSs41TTaFA\", \"createdAt\": \"2026-12-26T00:47:43.000Z\", \"url\": \"https://x.com/adityaag/status/2136624967940997292\", \"likes\": 12, \"retweets\": 0, \"replies\": 1, \"isQuote\": false, \"quotedTweetId\": null}]}",
+    "is_manual_input": false,
+    "is_duplicate": false,
+    "duplicate_of": "",
+    "is_verified": true,
+    "needs_follow_up": false,
+    "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+    "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+    "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+    "secondary_sources": [],
+    "multi_source": false,
+    "source_platform": "follow-builders",
+    "source_kind": "builder_x"
+  }
+]
