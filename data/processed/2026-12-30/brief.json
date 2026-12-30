@@ -1,0 +1,734 @@
+{
+  "date": "2026-12-30",
+  "title": "2026-12-30 每日 AI Builders 简讯",
+  "page_url": "https://lapiko12138-spec.github.io/ai-daily-brief/daily/2026-12-30.html",
+  "language": "中文为主 / Original titles retained",
+  "core_summary": [
+    {
+      "event_id": "c41a56c8cbca74a0",
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "company": "Builder Ecosystem",
+      "product": "X / @amasad",
+      "summary": "Follow Builders 记录到 Amjad Masad（@amasad） 在 X 上的最新动态。简介：ceo @replit. civilizationist。要点：1. AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "source_url": "https://x.com/amasad/status/2138072611011621004",
+      "source_name": "Follow Builders / @amasad",
+      "importance": "High",
+      "credibility": "community",
+      "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "evidence_points": [
+        "AI alignment with theft and genocide."
+      ],
+      "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "original_title": "Amjad Masad: AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "source_context": "Follow Builders / @amasad / X / @amasad 的原始信息主要包括：AI alignment with theft and genocide.",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "event_id": "a8323e5a031aef64",
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "company": "Builder Ecosystem",
+      "product": "X / @garrytan",
+      "summary": "Follow Builders 记录到 Garry Tan（@garrytan） 在 X 上的最新动态。简介：President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop。要点：1. AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enou... 2. My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that ou...",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "source_url": "https://x.com/garrytan/status/2138039505995419876",
+      "source_name": "Follow Builders / @garrytan",
+      "importance": "High",
+      "credibility": "community",
+      "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "evidence_points": [
+        "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. If you care about a problem enough to start, you are suddenly so close...",
+        "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them."
+      ],
+      "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "original_title": "Garry Tan: AI will be better than us at a lot of the work of building a company. That's why there will be more founders....",
+      "source_context": "Follow Builders / @garrytan / X / @garrytan 的原始信息主要包括：AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. If you care about a problem enough to start, you are suddenly so close...；My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them.",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "event_id": "fdaf2f175903926e",
+      "title": "Google / DeepMind 的模型/产品能力有新变化",
+      "company": "Google / DeepMind",
+      "product": "X / @swyx",
+      "summary": "Follow Builders 记录到 Swyx（@swyx） 在 X 上的最新动态。简介：achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AIE - @smol_ai - @cognition - @temporalio - @latentspace。要点：1. imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon 2. assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrass...",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "source_url": "https://x.com/swyx/status/2138150729554829402",
+      "source_name": "Follow Builders / @swyx",
+      "importance": "Medium",
+      "credibility": "community",
+      "core_viewpoint": "核心信号是模型能力继续被包装进用户可感知的产品入口。",
+      "evidence_points": [
+        "imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+        "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in",
+        "it's an embarrass"
+      ],
+      "reader_takeaway": "我的判断：先确认它是否有明确产品入口、价格/限制和可复现实例，再判断影响。",
+      "original_title": "Swyx: imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+      "source_context": "Follow Builders / @swyx / X / @swyx 的原始信息主要包括：imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon；assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "event_id": "4c623d424d711f70",
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "company": "Builder Ecosystem",
+      "product": "X / @rauchg",
+      "summary": "Follow Builders 记录到 Guillermo Rauch（@rauchg） 在 X 上的最新动态。简介：@vercel CEO。要点：1. 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port... 2. I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every...",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "source_url": "https://x.com/rauchg/status/2138091180613398757",
+      "source_name": "Follow Builders / @rauchg",
+      "importance": "Medium",
+      "credibility": "community",
+      "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "evidence_points": [
+        "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port",
+        "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every"
+      ],
+      "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "original_title": "Guillermo Rauch: 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead...",
+      "source_context": "Follow Builders / @rauchg / X / @rauchg 的原始信息主要包括：20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port；I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "event_id": "fcfa1a6904ca1dff",
+      "title": "Podcasts / Interviews 的模型/产品能力有新变化",
+      "company": "Podcasts / Interviews",
+      "product": "Latent Space",
+      "summary": "Follow Builders 收录了 Latent Space 的一期播客：The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram。转录摘要线索：Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's...",
+      "why_it_matters": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。",
+      "source_url": "https://www.youtube.com/@LatentSpacePod",
+      "source_name": "Follow Builders / Latent Space",
+      "importance": "Medium",
+      "credibility": "media",
+      "core_viewpoint": "核心信号是模型能力继续被包装进用户可感知的产品入口。",
+      "evidence_points": [
+        "We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.",
+        "And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
+        "Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks.",
+        "Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped."
+      ],
+      "reader_takeaway": "我的判断：先确认它是否有明确产品入口、价格/限制和可复现实例，再判断影响。",
+      "original_title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source_context": "Follow Builders / Latent Space 的原始信息主要包括：We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.；And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    }
+  ],
+  "company_updates": {
+    "Google / DeepMind": [
+      {
+        "id": "fdaf2f175903926e",
+        "date": "2026-12-30",
+        "title": "Swyx: imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+        "title_zh": "Google / DeepMind 的模型/产品能力有新变化",
+        "summary": "Follow Builders 记录到 Swyx（@swyx） 在 X 上的最新动态。简介：achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AIE - @smol_ai - @cognition - @temporalio - @latentspace。要点：1. imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon 2. assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrass...",
+        "company": "Google / DeepMind",
+        "product": "X / @swyx",
+        "category": "模型更新",
+        "tags": [
+          "Builder 观点",
+          "X",
+          "模型更新",
+          "开源模型"
+        ],
+        "importance": "Medium",
+        "credibility": "community",
+        "source_name": "Follow Builders / @swyx",
+        "source_url": "https://x.com/swyx/status/2138150729554829402",
+        "published_at": "2026-12-30T13:50:33+08:00",
+        "fetched_at": "2026-12-30T15:36:44.273867+08:00",
+        "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Swyx\", \"handle\": \"swyx\", \"bio\": \"achieve ambition with intentionality, intensity, integrity & insanity.\\n\\naffiliations:\\n- @AIE\\n- @smol_ai\\n- @cognition\\n- @temporalio\\n- @latentspace\", \"tweets\": [{\"id\": \"2138150729554829402\", \"text\": \"imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon\", \"createdAt\": \"2026-12-30T05:50:33.000Z\", \"url\": \"https://x.com/swyx/status/2138150729554829402\", \"likes\": 27, \"retweets\": 2, \"replies\": 5, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138074809145917542\", \"text\": \"on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack does well https://t.co/Pases8EYEc\", \"createdAt\": \"2026-12-30T00:48:52.000Z\", \"url\": \"https://x.com/swyx/status/2138074809145917542\", \"likes\": 50, \"retweets\": 0, \"replies\": 15, \"isQuote\": true, \"quotedTweetId\": \"2137901673624518874\"}, {\"id\": \"2138042198377803999\", \"text\": \"assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence\\n\\ninput-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*\\n\\nslow agi is artificial intelligence but is not artificial life\\n\\nCoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.\\n\\n*solved by bot/dot/duet patterns but nobody has committed to it being primary\", \"createdAt\": \"2026-12-29T22:39:17.000Z\", \"url\": \"https://x.com/swyx/status/2138042198377803999\", \"likes\": 61, \"retweets\": 2, \"replies\": 102, \"isQuote\": true, \"quotedTweetId\": \"2138037099593187383\"}]}, \"tweets\": [{\"id\": \"2138150729554829402\", \"text\": \"imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon\", \"createdAt\": \"2026-12-30T05:50:33.000Z\", \"url\": \"https://x.com/swyx/status/2138150729554829402\", \"likes\": 27, \"retweets\": 2, \"replies\": 5, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138042198377803999\", \"text\": \"assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence\\n\\ninput-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*\\n\\nslow agi is artificial intelligence but is not artificial life\\n\\nCoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.\\n\\n*solved by bot/dot/duet patterns but nobody has committed to it being primary\", \"createdAt\": \"2026-12-29T22:39:17.000Z\", \"url\": \"https://x.com/swyx/status/2138...",
+        "is_manual_input": false,
+        "is_duplicate": false,
+        "duplicate_of": "",
+        "is_verified": true,
+        "needs_follow_up": false,
+        "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+        "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+        "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+        "secondary_sources": [
+          {
+            "source_name": "@swyx",
+            "source_url": "https://x.com/swyx/status/2138042198377803999",
+            "credibility": "community"
+          }
+        ],
+        "multi_source": false,
+        "source_platform": "follow-builders",
+        "source_kind": "builder_x",
+        "original_title": "Swyx: imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+        "core_viewpoint": "核心信号是模型能力继续被包装进用户可感知的产品入口。",
+        "evidence_points": [
+          "imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+          "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in",
+          "it's an embarrass"
+        ],
+        "source_context": "Follow Builders / @swyx / X / @swyx 的原始信息主要包括：imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon；assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in",
+        "reader_takeaway": "我的判断：先确认它是否有明确产品入口、价格/限制和可复现实例，再判断影响。",
+        "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+      }
+    ],
+    "Builder Ecosystem": [
+      {
+        "id": "c41a56c8cbca74a0",
+        "date": "2026-12-30",
+        "title": "Amjad Masad: AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+        "title_zh": "Builder Ecosystem 生态出现一条值得记录的信号",
+        "summary": "Follow Builders 记录到 Amjad Masad（@amasad） 在 X 上的最新动态。简介：ceo @replit. civilizationist。要点：1. AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+        "company": "Builder Ecosystem",
+        "product": "X / @amasad",
+        "category": "Builder 观点",
+        "tags": [
+          "Builder 观点",
+          "X",
+          "安全与合规"
+        ],
+        "importance": "High",
+        "credibility": "community",
+        "source_name": "Follow Builders / @amasad",
+        "source_url": "https://x.com/amasad/status/2138072611011621004",
+        "published_at": "2026-12-30T08:40:08+08:00",
+        "fetched_at": "2026-12-30T15:36:44.274519+08:00",
+        "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Amjad Masad\", \"handle\": \"amasad\", \"bio\": \"ceo @replit. civilizationist\", \"tweets\": [{\"id\": \"2138072611011621004\", \"text\": \"AI alignment with theft and genocide. https://t.co/x9Bro7MMi2\", \"createdAt\": \"2026-12-30T00:40:08.000Z\", \"url\": \"https://x.com/amasad/status/2138072611011621004\", \"likes\": 1769, \"retweets\": 220, \"replies\": 34, \"isQuote\": true, \"quotedTweetId\": \"2137979876678525100\"}, {\"id\": \"2138050687787221395\", \"text\": \"3D slop era.\", \"createdAt\": \"2026-12-29T23:13:01.000Z\", \"url\": \"https://x.com/amasad/status/2138050687787221395\", \"likes\": 869, \"retweets\": 41, \"replies\": 131, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2137803751914405904\", \"text\": \"If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?\", \"createdAt\": \"2026-12-29T06:51:47.000Z\", \"url\": \"https://x.com/amasad/status/2137803751914405904\", \"likes\": 4339, \"retweets\": 207, \"replies\": 506, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2138072611011621004\", \"text\": \"AI alignment with theft and genocide. https://t.co/x9Bro7MMi2\", \"createdAt\": \"2026-12-30T00:40:08.000Z\", \"url\": \"https://x.com/amasad/status/2138072611011621004\", \"likes\": 1769, \"retweets\": 220, \"replies\": 34, \"isQuote\": true, \"quotedTweetId\": \"2137979876678525100\"}]}",
+        "is_manual_input": false,
+        "is_duplicate": false,
+        "duplicate_of": "",
+        "is_verified": true,
+        "needs_follow_up": false,
+        "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+        "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+        "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+        "secondary_sources": [],
+        "multi_source": false,
+        "source_platform": "follow-builders",
+        "source_kind": "builder_x",
+        "original_title": "Amjad Masad: AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+        "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+        "evidence_points": [
+          "AI alignment with theft and genocide."
+        ],
+        "source_context": "Follow Builders / @amasad / X / @amasad 的原始信息主要包括：AI alignment with theft and genocide.",
+        "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+        "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+      },
+      {
+        "id": "a8323e5a031aef64",
+        "date": "2026-12-30",
+        "title": "Garry Tan: AI will be better than us at a lot of the work of building a company. That's why there will be more founders....",
+        "title_zh": "Builder Ecosystem 生态出现一条值得记录的信号",
+        "summary": "Follow Builders 记录到 Garry Tan（@garrytan） 在 X 上的最新动态。简介：President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop。要点：1. AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enou... 2. My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that ou...",
+        "company": "Builder Ecosystem",
+        "product": "X / @garrytan",
+        "category": "Builder 观点",
+        "tags": [
+          "Builder 观点",
+          "X"
+        ],
+        "importance": "High",
+        "credibility": "community",
+        "source_name": "Follow Builders / @garrytan",
+        "source_url": "https://x.com/garrytan/status/2138039505995419876",
+        "published_at": "2026-12-30T06:28:35+08:00",
+        "fetched_at": "2026-12-30T15:36:44.275242+08:00",
+        "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Garry Tan\", \"handle\": \"garrytan\", \"bio\": \"President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop\", \"tweets\": [{\"id\": \"2138039505995419876\", \"text\": \"AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\\n\\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \\n\\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.\", \"createdAt\": \"2026-12-29T22:28:35.000Z\", \"url\": \"https://x.com/garrytan/status/2138039505995419876\", \"likes\": 830, \"retweets\": 59, \"replies\": 205, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138036358736392320\", \"text\": \"My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\\n\\nThe quote is \\\"We're such retards.\\\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \\n\\nI disagree that AI makes founders obsolete. I think it makes way more of them.\", \"createdAt\": \"2026-12-29T22:16:05.000Z\", \"url\": \"https://x.com/garrytan/status/2138036358736392320\", \"likes\": 1949, \"retweets\": 68, \"replies\": 292, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2138039505995419876\", \"text\": \"AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\\n\\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \\n\\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.\", \"createdAt\": \"2026-12-29T22:28:35.000Z\", \"url\": \"https://x.com/garrytan/status/2138039505995419876\", \"likes\": 830, \"retweets\": 59, \"replies\": 205, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138036358736392320\", \"text\": \"My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\\n\\nThe quote is \\\"We're such retards.\\\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \\n\\nI disagree that AI makes founders obsolete. I think it makes way more of them.\", \"createdAt\": \"2026-12-29T22:16:05.000Z\", \"url\": \"https://x.com/garrytan/status/2138036358736392320\", \"likes\": 1949, \"retweets\": 68, \"replies\": 292, \"isQuote\": false, \"quotedTweetId\": null}]}",
+        "is_manual_input": false,
+        "is_duplicate": false,
+        "duplicate_of": "",
+        "is_verified": true,
+        "needs_follow_up": false,
+        "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+        "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+        "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+        "secondary_sources": [
+          {
+            "source_name": "@garrytan",
+            "source_url": "https://x.com/garrytan/status/2138036358736392320",
+            "credibility": "community"
+          }
+        ],
+        "multi_source": false,
+        "source_platform": "follow-builders",
+        "source_kind": "builder_x",
+        "original_title": "Garry Tan: AI will be better than us at a lot of the work of building a company. That's why there will be more founders....",
+        "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+        "evidence_points": [
+          "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. If you care about a problem enough to start, you are suddenly so close...",
+          "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them."
+        ],
+        "source_context": "Follow Builders / @garrytan / X / @garrytan 的原始信息主要包括：AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. If you care about a problem enough to start, you are suddenly so close...；My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them.",
+        "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+        "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+      },
+      {
+        "id": "4c623d424d711f70",
+        "date": "2026-12-30",
+        "title": "Guillermo Rauch: 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead...",
+        "title_zh": "Builder Ecosystem 生态出现一条值得记录的信号",
+        "summary": "Follow Builders 记录到 Guillermo Rauch（@rauchg） 在 X 上的最新动态。简介：@vercel CEO。要点：1. 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port... 2. I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every...",
+        "company": "Builder Ecosystem",
+        "product": "X / @rauchg",
+        "category": "Builder 观点",
+        "tags": [
+          "Builder 观点",
+          "X"
+        ],
+        "importance": "Medium",
+        "credibility": "community",
+        "source_name": "Follow Builders / @rauchg",
+        "source_url": "https://x.com/rauchg/status/2138091180613398757",
+        "published_at": "2026-12-30T09:53:55+08:00",
+        "fetched_at": "2026-12-30T15:36:44.274984+08:00",
+        "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Guillermo Rauch\", \"handle\": \"rauchg\", \"bio\": \"@vercel CEO\", \"tweets\": [{\"id\": \"2138091180613398757\", \"text\": \"20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\\n\\nThe pitch was that instead of that \\\"easy mode\\\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\\n\\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\\n\\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\\n\\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\\n\\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.\", \"createdAt\": \"2026-12-30T01:53:55.000Z\", \"url\": \"https://x.com/rauchg/status/2138091180613398757\", \"likes\": 420, \"retweets\": 19, \"replies\": 119, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138007487752372594\", \"text\": \"I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\\n\\nI think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.\\n\\nThere’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.\\n\\nMaybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!\", \"createdAt\": \"2026-12-29T20:21:21.000Z\", \"url\": \"https://x.com/rauchg/status/2138007487752372594\", \"likes\": 651, \"retweets\": 29, \"replies\": 184, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2138091180613398757\", \"text\": \"20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\\n\\nThe pitch was that instead of that \\\"easy mode\\\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\\n\\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\\n\\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\\n\\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verifi...",
+        "is_manual_input": false,
+        "is_duplicate": false,
+        "duplicate_of": "",
+        "is_verified": true,
+        "needs_follow_up": false,
+        "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+        "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+        "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+        "secondary_sources": [
+          {
+            "source_name": "@rauchg",
+            "source_url": "https://x.com/rauchg/status/2138007487752372594",
+            "credibility": "community"
+          }
+        ],
+        "multi_source": false,
+        "source_platform": "follow-builders",
+        "source_kind": "builder_x",
+        "original_title": "Guillermo Rauch: 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead...",
+        "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+        "evidence_points": [
+          "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port",
+          "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every"
+        ],
+        "source_context": "Follow Builders / @rauchg / X / @rauchg 的原始信息主要包括：20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port；I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every",
+        "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+        "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+      }
+    ],
+    "Podcasts / Interviews": [
+      {
+        "id": "fcfa1a6904ca1dff",
+        "date": "2026-12-30",
+        "title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "title_zh": "Podcasts / Interviews 的模型/产品能力有新变化",
+        "summary": "Follow Builders 收录了 Latent Space 的一期播客：The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram。转录摘要线索：Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's...",
+        "company": "Podcasts / Interviews",
+        "product": "Latent Space",
+        "category": "模型更新",
+        "tags": [
+          "Builder 访谈",
+          "Podcast",
+          "模型更新",
+          "产品功能"
+        ],
+        "importance": "Medium",
+        "credibility": "media",
+        "source_name": "Follow Builders / Latent Space",
+        "source_url": "https://www.youtube.com/@LatentSpacePod",
+        "published_at": "2026-12-30T05:57:06+08:00",
+        "fetched_at": "2026-12-30T15:36:44.277471+08:00",
+        "raw_text": "Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped. And that's basically the, uh, API version of OpenAI Skydive, which is a really mind-blowing way of interacting with your computer live with your voice and just doing computer use all at the same time. And I've basically been struggling in my entire Late in Space and AIE work to try to accurately cover multimodality. People usually have a multimodality track in their conferences, and mostly I've stopped. I, I had one in 2024. Really, people have just, like, really different things when they mean multimodality. They, they mean voice, they mean image gen, they mean, uh, world models sometimes, um, and they mean all sorts of different things. And actually, those problems are quite different usually. I feel like the return of multimodality is here [laughs] because Astra now has native video and audio encoders. Uh, for a long time Gemini was the only frontier model that had native video understanding, still underrated for doing things like editing this video podcast. And I just think, like, this, this sort of real-time multimodal interaction AI race is on now, uh, in a, in a way that was very, very not on at, let's say, at the start of this year. And I think that's a really good thing. Um, the world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time. And to see this swing back towards system one, towards live interaction real time is very promising. There are trade-offs. Um, I didn't know until I read the fine print, and maybe some of you don't know, that OpenAI Skydive is actually a GPT 6.1 tera model. Uh, so you are running a dumber model, but usually if you're watching the screen and just telling your computer what to do, probably you don't need a super smart model. Would it be nice? Yeah, it would be. We've done episodes on computer use. Uh, definitely check out our Dev Day episode with Ari Weinstein, uh, who eventually ended up leading OpenAI Skydive. So, uh, we'll link it in the description here. Uh, but today's guest is Quinla Cramer, who we've known for a long time, and he's been a big supporter of AIE, uh, and now Late in Space with, uh, Daily. There's a super interesting story here, and super timely story here because they just got acquired by Deepgram. Deepgram, who sponsored the podcast before, but this is, uh, a separate episode. And, um, we find a lot of interesting s- uh, overlaps in the...",
+        "is_manual_input": false,
+        "is_duplicate": false,
+        "duplicate_of": "",
+        "is_verified": true,
+        "needs_follow_up": false,
+        "analysis": "初步判断：Agent 相关讨论正在从“模型能不能做”转向“如何嵌入个人和企业工作流”。",
+        "why_it_matters": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。",
+        "action_suggestion": "优先听这期访谈或检索转录，提炼 builder 对产品、商业化和 Agent 工作流的原始判断。",
+        "secondary_sources": [],
+        "multi_source": false,
+        "source_platform": "follow-builders",
+        "source_kind": "podcast",
+        "original_title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "core_viewpoint": "核心信号是模型能力继续被包装进用户可感知的产品入口。",
+        "evidence_points": [
+          "We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.",
+          "And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
+          "Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks.",
+          "Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped."
+        ],
+        "source_context": "Follow Builders / Latent Space 的原始信息主要包括：We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.；And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
+        "reader_takeaway": "我的判断：先确认它是否有明确产品入口、价格/限制和可复现实例，再判断影响。",
+        "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+      }
+    ]
+  },
+  "deep_dives": [
+    {
+      "event_id": "c41a56c8cbca74a0",
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "company": "Builder Ecosystem",
+      "source_url": "https://x.com/amasad/status/2138072611011621004",
+      "source_name": "Follow Builders / @amasad",
+      "problem_solved": "目前只能确认这是一个值得跟踪的 builder 或生态更新，具体问题需要继续看原文细节。",
+      "industry_signal": "行业信号仍需结合后续官方细节、开发者反馈和竞品动作确认。",
+      "competition_impact": "对竞争格局的影响取决于 Builder Ecosystem 是否能把这次更新转化为稳定产品入口、API 使用量或开发者生态优势。",
+      "user_impact": "开发者、企业客户和普通用户的实际收益仍需看可用入口、价格和限制条件。",
+      "business_impact": "商业化影响暂时需要更多使用数据和客户场景验证。",
+      "personal_takeaway": "建议保留官方链接，后续和同类公司更新放在一起比较。",
+      "uncertainty": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "event_id": "a8323e5a031aef64",
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "company": "Builder Ecosystem",
+      "source_url": "https://x.com/garrytan/status/2138039505995419876",
+      "source_name": "Follow Builders / @garrytan",
+      "problem_solved": "目前只能确认这是一个值得跟踪的 builder 或生态更新，具体问题需要继续看原文细节。",
+      "industry_signal": "行业信号仍需结合后续官方细节、开发者反馈和竞品动作确认。",
+      "competition_impact": "对竞争格局的影响取决于 Builder Ecosystem 是否能把这次更新转化为稳定产品入口、API 使用量或开发者生态优势。",
+      "user_impact": "开发者、企业客户和普通用户的实际收益仍需看可用入口、价格和限制条件。",
+      "business_impact": "商业化影响暂时需要更多使用数据和客户场景验证。",
+      "personal_takeaway": "建议保留官方链接，后续和同类公司更新放在一起比较。",
+      "uncertainty": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "event_id": "fdaf2f175903926e",
+      "title": "Google / DeepMind 的模型/产品能力有新变化",
+      "company": "Google / DeepMind",
+      "source_url": "https://x.com/swyx/status/2138150729554829402",
+      "source_name": "Follow Builders / @swyx",
+      "problem_solved": "主要围绕模型能力、可用范围或产品化入口做增强。",
+      "industry_signal": "行业信号是开源模型仍在为私有化、成本控制和生态扩散提供替代路径。",
+      "competition_impact": "对竞争格局的影响取决于 Google / DeepMind 是否能把这次更新转化为稳定产品入口、API 使用量或开发者生态优势。",
+      "user_impact": "开发者、企业客户和普通用户的实际收益仍需看可用入口、价格和限制条件。",
+      "business_impact": "商业化影响暂时需要更多使用数据和客户场景验证。",
+      "personal_takeaway": "建议保留官方链接，后续和同类公司更新放在一起比较。",
+      "uncertainty": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    }
+  ],
+  "agent_tools": [
+    {
+      "event_id": "fcfa1a6904ca1dff",
+      "title": "Podcasts / Interviews 的模型/产品能力有新变化",
+      "company": "Podcasts / Interviews",
+      "source_url": "https://www.youtube.com/@LatentSpacePod",
+      "workflow_help": "可能帮助把模型能力接入编码、检索、企业知识库或自动化任务链路。",
+      "try_or_not": "值得试用",
+      "scenarios": "适合检索增强、信息核查、研究型工作流和知识库问答。",
+      "business_relevance": "与业务自动化、AI 工作台、云服务销售中的方案理解有关，适合沉淀为案例。",
+      "importance": "Medium",
+      "credibility": "media"
+    }
+  ],
+  "model_api_changes": [
+    {
+      "company": "Google / DeepMind",
+      "model_product": "X / @swyx",
+      "before": "信息不足",
+      "after": "Follow Builders 记录到 Swyx（@swyx） 在 X 上的最新动态。简介：achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AIE - @smol_ai - @cognition - @temporalio - @latentspace。要点：1. imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon 2. assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrass...",
+      "change_type": "Builder 观点, X, 模型更新",
+      "developer_impact": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "business_impact": "商业化影响暂时需要更多使用数据和客户场景验证。",
+      "source_url": "https://x.com/swyx/status/2138150729554829402"
+    },
+    {
+      "company": "Podcasts / Interviews",
+      "model_product": "Latent Space",
+      "before": "信息不足",
+      "after": "Follow Builders 收录了 Latent Space 的一期播客：The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram。转录摘要线索：Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's...",
+      "change_type": "Builder 访谈, Podcast, 模型更新",
+      "developer_impact": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。",
+      "business_impact": "商业化影响暂时需要更多使用数据和客户场景验证。",
+      "source_url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  ],
+  "manual_review": [],
+  "cognition": [
+    {
+      "insight": "每日追踪的价值在于把零散更新沉淀成可复用的判断框架。",
+      "explanation": "单条信息可能很小，但连续观察能帮助识别平台战略和商业化节奏。",
+      "source_title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "source_url": "https://x.com/amasad/status/2138072611011621004"
+    },
+    {
+      "insight": "模型竞争正在从单点能力转向模型、工具链和分发渠道的组合竞争。",
+      "explanation": "只看 benchmark 容易低估产品入口和开发者生态的价值。",
+      "source_title": "Google / DeepMind 的模型/产品能力有新变化",
+      "source_url": "https://x.com/swyx/status/2138150729554829402"
+    }
+  ],
+  "actions": [
+    {
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "action": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "source_url": "https://x.com/amasad/status/2138072611011621004",
+      "reason": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。"
+    },
+    {
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "action": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "source_url": "https://x.com/garrytan/status/2138039505995419876",
+      "reason": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。"
+    },
+    {
+      "title": "Google / DeepMind 的模型/产品能力有新变化",
+      "action": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "source_url": "https://x.com/swyx/status/2138150729554829402",
+      "reason": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。"
+    },
+    {
+      "title": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "action": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "source_url": "https://x.com/rauchg/status/2138091180613398757",
+      "reason": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。"
+    },
+    {
+      "title": "Podcasts / Interviews 的模型/产品能力有新变化",
+      "action": "优先听这期访谈或检索转录，提炼 builder 对产品、商业化和 Agent 工作流的原始判断。",
+      "source_url": "https://www.youtube.com/@LatentSpacePod",
+      "reason": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。"
+    }
+  ],
+  "events": [
+    {
+      "id": "c41a56c8cbca74a0",
+      "date": "2026-12-30",
+      "title": "Amjad Masad: AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "title_zh": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "summary": "Follow Builders 记录到 Amjad Masad（@amasad） 在 X 上的最新动态。简介：ceo @replit. civilizationist。要点：1. AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "company": "Builder Ecosystem",
+      "product": "X / @amasad",
+      "category": "Builder 观点",
+      "tags": [
+        "Builder 观点",
+        "X",
+        "安全与合规"
+      ],
+      "importance": "High",
+      "credibility": "community",
+      "source_name": "Follow Builders / @amasad",
+      "source_url": "https://x.com/amasad/status/2138072611011621004",
+      "published_at": "2026-12-30T08:40:08+08:00",
+      "fetched_at": "2026-12-30T15:36:44.274519+08:00",
+      "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Amjad Masad\", \"handle\": \"amasad\", \"bio\": \"ceo @replit. civilizationist\", \"tweets\": [{\"id\": \"2138072611011621004\", \"text\": \"AI alignment with theft and genocide. https://t.co/x9Bro7MMi2\", \"createdAt\": \"2026-12-30T00:40:08.000Z\", \"url\": \"https://x.com/amasad/status/2138072611011621004\", \"likes\": 1769, \"retweets\": 220, \"replies\": 34, \"isQuote\": true, \"quotedTweetId\": \"2137979876678525100\"}, {\"id\": \"2138050687787221395\", \"text\": \"3D slop era.\", \"createdAt\": \"2026-12-29T23:13:01.000Z\", \"url\": \"https://x.com/amasad/status/2138050687787221395\", \"likes\": 869, \"retweets\": 41, \"replies\": 131, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2137803751914405904\", \"text\": \"If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?\", \"createdAt\": \"2026-12-29T06:51:47.000Z\", \"url\": \"https://x.com/amasad/status/2137803751914405904\", \"likes\": 4339, \"retweets\": 207, \"replies\": 506, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2138072611011621004\", \"text\": \"AI alignment with theft and genocide. https://t.co/x9Bro7MMi2\", \"createdAt\": \"2026-12-30T00:40:08.000Z\", \"url\": \"https://x.com/amasad/status/2138072611011621004\", \"likes\": 1769, \"retweets\": 220, \"replies\": 34, \"isQuote\": true, \"quotedTweetId\": \"2137979876678525100\"}]}",
+      "is_manual_input": false,
+      "is_duplicate": false,
+      "duplicate_of": "",
+      "is_verified": true,
+      "needs_follow_up": false,
+      "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "secondary_sources": [],
+      "multi_source": false,
+      "source_platform": "follow-builders",
+      "source_kind": "builder_x",
+      "original_title": "Amjad Masad: AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "evidence_points": [
+        "AI alignment with theft and genocide."
+      ],
+      "source_context": "Follow Builders / @amasad / X / @amasad 的原始信息主要包括：AI alignment with theft and genocide.",
+      "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "id": "a8323e5a031aef64",
+      "date": "2026-12-30",
+      "title": "Garry Tan: AI will be better than us at a lot of the work of building a company. That's why there will be more founders....",
+      "title_zh": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "summary": "Follow Builders 记录到 Garry Tan（@garrytan） 在 X 上的最新动态。简介：President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop。要点：1. AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enou... 2. My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that ou...",
+      "company": "Builder Ecosystem",
+      "product": "X / @garrytan",
+      "category": "Builder 观点",
+      "tags": [
+        "Builder 观点",
+        "X"
+      ],
+      "importance": "High",
+      "credibility": "community",
+      "source_name": "Follow Builders / @garrytan",
+      "source_url": "https://x.com/garrytan/status/2138039505995419876",
+      "published_at": "2026-12-30T06:28:35+08:00",
+      "fetched_at": "2026-12-30T15:36:44.275242+08:00",
+      "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Garry Tan\", \"handle\": \"garrytan\", \"bio\": \"President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop\", \"tweets\": [{\"id\": \"2138039505995419876\", \"text\": \"AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\\n\\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \\n\\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.\", \"createdAt\": \"2026-12-29T22:28:35.000Z\", \"url\": \"https://x.com/garrytan/status/2138039505995419876\", \"likes\": 830, \"retweets\": 59, \"replies\": 205, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138036358736392320\", \"text\": \"My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\\n\\nThe quote is \\\"We're such retards.\\\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \\n\\nI disagree that AI makes founders obsolete. I think it makes way more of them.\", \"createdAt\": \"2026-12-29T22:16:05.000Z\", \"url\": \"https://x.com/garrytan/status/2138036358736392320\", \"likes\": 1949, \"retweets\": 68, \"replies\": 292, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2138039505995419876\", \"text\": \"AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\\n\\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \\n\\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.\", \"createdAt\": \"2026-12-29T22:28:35.000Z\", \"url\": \"https://x.com/garrytan/status/2138039505995419876\", \"likes\": 830, \"retweets\": 59, \"replies\": 205, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138036358736392320\", \"text\": \"My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\\n\\nThe quote is \\\"We're such retards.\\\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \\n\\nI disagree that AI makes founders obsolete. I think it makes way more of them.\", \"createdAt\": \"2026-12-29T22:16:05.000Z\", \"url\": \"https://x.com/garrytan/status/2138036358736392320\", \"likes\": 1949, \"retweets\": 68, \"replies\": 292, \"isQuote\": false, \"quotedTweetId\": null}]}",
+      "is_manual_input": false,
+      "is_duplicate": false,
+      "duplicate_of": "",
+      "is_verified": true,
+      "needs_follow_up": false,
+      "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "secondary_sources": [
+        {
+          "source_name": "@garrytan",
+          "source_url": "https://x.com/garrytan/status/2138036358736392320",
+          "credibility": "community"
+        }
+      ],
+      "multi_source": false,
+      "source_platform": "follow-builders",
+      "source_kind": "builder_x",
+      "original_title": "Garry Tan: AI will be better than us at a lot of the work of building a company. That's why there will be more founders....",
+      "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "evidence_points": [
+        "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. If you care about a problem enough to start, you are suddenly so close...",
+        "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them."
+      ],
+      "source_context": "Follow Builders / @garrytan / X / @garrytan 的原始信息主要包括：AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. If you care about a problem enough to start, you are suddenly so close...；My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them.",
+      "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "id": "fdaf2f175903926e",
+      "date": "2026-12-30",
+      "title": "Swyx: imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+      "title_zh": "Google / DeepMind 的模型/产品能力有新变化",
+      "summary": "Follow Builders 记录到 Swyx（@swyx） 在 X 上的最新动态。简介：achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AIE - @smol_ai - @cognition - @temporalio - @latentspace。要点：1. imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon 2. assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrass...",
+      "company": "Google / DeepMind",
+      "product": "X / @swyx",
+      "category": "模型更新",
+      "tags": [
+        "Builder 观点",
+        "X",
+        "模型更新",
+        "开源模型"
+      ],
+      "importance": "Medium",
+      "credibility": "community",
+      "source_name": "Follow Builders / @swyx",
+      "source_url": "https://x.com/swyx/status/2138150729554829402",
+      "published_at": "2026-12-30T13:50:33+08:00",
+      "fetched_at": "2026-12-30T15:36:44.273867+08:00",
+      "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Swyx\", \"handle\": \"swyx\", \"bio\": \"achieve ambition with intentionality, intensity, integrity & insanity.\\n\\naffiliations:\\n- @AIE\\n- @smol_ai\\n- @cognition\\n- @temporalio\\n- @latentspace\", \"tweets\": [{\"id\": \"2138150729554829402\", \"text\": \"imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon\", \"createdAt\": \"2026-12-30T05:50:33.000Z\", \"url\": \"https://x.com/swyx/status/2138150729554829402\", \"likes\": 27, \"retweets\": 2, \"replies\": 5, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138074809145917542\", \"text\": \"on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack does well https://t.co/Pases8EYEc\", \"createdAt\": \"2026-12-30T00:48:52.000Z\", \"url\": \"https://x.com/swyx/status/2138074809145917542\", \"likes\": 50, \"retweets\": 0, \"replies\": 15, \"isQuote\": true, \"quotedTweetId\": \"2137901673624518874\"}, {\"id\": \"2138042198377803999\", \"text\": \"assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence\\n\\ninput-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*\\n\\nslow agi is artificial intelligence but is not artificial life\\n\\nCoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.\\n\\n*solved by bot/dot/duet patterns but nobody has committed to it being primary\", \"createdAt\": \"2026-12-29T22:39:17.000Z\", \"url\": \"https://x.com/swyx/status/2138042198377803999\", \"likes\": 61, \"retweets\": 2, \"replies\": 102, \"isQuote\": true, \"quotedTweetId\": \"2138037099593187383\"}]}, \"tweets\": [{\"id\": \"2138150729554829402\", \"text\": \"imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon\", \"createdAt\": \"2026-12-30T05:50:33.000Z\", \"url\": \"https://x.com/swyx/status/2138150729554829402\", \"likes\": 27, \"retweets\": 2, \"replies\": 5, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138042198377803999\", \"text\": \"assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence\\n\\ninput-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*\\n\\nslow agi is artificial intelligence but is not artificial life\\n\\nCoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.\\n\\n*solved by bot/dot/duet patterns but nobody has committed to it being primary\", \"createdAt\": \"2026-12-29T22:39:17.000Z\", \"url\": \"https://x.com/swyx/status/2138...",
+      "is_manual_input": false,
+      "is_duplicate": false,
+      "duplicate_of": "",
+      "is_verified": true,
+      "needs_follow_up": false,
+      "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "secondary_sources": [
+        {
+          "source_name": "@swyx",
+          "source_url": "https://x.com/swyx/status/2138042198377803999",
+          "credibility": "community"
+        }
+      ],
+      "multi_source": false,
+      "source_platform": "follow-builders",
+      "source_kind": "builder_x",
+      "original_title": "Swyx: imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+      "core_viewpoint": "核心信号是模型能力继续被包装进用户可感知的产品入口。",
+      "evidence_points": [
+        "imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon",
+        "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in",
+        "it's an embarrass"
+      ],
+      "source_context": "Follow Builders / @swyx / X / @swyx 的原始信息主要包括：imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon；assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in",
+      "reader_takeaway": "我的判断：先确认它是否有明确产品入口、价格/限制和可复现实例，再判断影响。",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "id": "4c623d424d711f70",
+      "date": "2026-12-30",
+      "title": "Guillermo Rauch: 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead...",
+      "title_zh": "Builder Ecosystem 生态出现一条值得记录的信号",
+      "summary": "Follow Builders 记录到 Guillermo Rauch（@rauchg） 在 X 上的最新动态。简介：@vercel CEO。要点：1. 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port... 2. I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every...",
+      "company": "Builder Ecosystem",
+      "product": "X / @rauchg",
+      "category": "Builder 观点",
+      "tags": [
+        "Builder 观点",
+        "X"
+      ],
+      "importance": "Medium",
+      "credibility": "community",
+      "source_name": "Follow Builders / @rauchg",
+      "source_url": "https://x.com/rauchg/status/2138091180613398757",
+      "published_at": "2026-12-30T09:53:55+08:00",
+      "fetched_at": "2026-12-30T15:36:44.274984+08:00",
+      "raw_text": "{\"builder\": {\"source\": \"x\", \"name\": \"Guillermo Rauch\", \"handle\": \"rauchg\", \"bio\": \"@vercel CEO\", \"tweets\": [{\"id\": \"2138091180613398757\", \"text\": \"20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\\n\\nThe pitch was that instead of that \\\"easy mode\\\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\\n\\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\\n\\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\\n\\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\\n\\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.\", \"createdAt\": \"2026-12-30T01:53:55.000Z\", \"url\": \"https://x.com/rauchg/status/2138091180613398757\", \"likes\": 420, \"retweets\": 19, \"replies\": 119, \"isQuote\": false, \"quotedTweetId\": null}, {\"id\": \"2138007487752372594\", \"text\": \"I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\\n\\nI think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.\\n\\nThere’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.\\n\\nMaybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!\", \"createdAt\": \"2026-12-29T20:21:21.000Z\", \"url\": \"https://x.com/rauchg/status/2138007487752372594\", \"likes\": 651, \"retweets\": 29, \"replies\": 184, \"isQuote\": false, \"quotedTweetId\": null}]}, \"tweets\": [{\"id\": \"2138091180613398757\", \"text\": \"20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\\n\\nThe pitch was that instead of that \\\"easy mode\\\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\\n\\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\\n\\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\\n\\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verifi...",
+      "is_manual_input": false,
+      "is_duplicate": false,
+      "duplicate_of": "",
+      "is_verified": true,
+      "needs_follow_up": false,
+      "analysis": "初步判断：需要把 builder 观点和官方产品事实分开看，避免把个人判断误读为已发布能力。",
+      "why_it_matters": "这不是官方公告，但来自一线 builder 的原始表达，适合作为行业温度和早期信号来源。",
+      "action_suggestion": "打开原始 X 链接，判断这是否只是个人观点，还是已经对应到产品、文档或可试用入口。",
+      "secondary_sources": [
+        {
+          "source_name": "@rauchg",
+          "source_url": "https://x.com/rauchg/status/2138007487752372594",
+          "credibility": "community"
+        }
+      ],
+      "multi_source": false,
+      "source_platform": "follow-builders",
+      "source_kind": "builder_x",
+      "original_title": "Guillermo Rauch: 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead...",
+      "core_viewpoint": "这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "evidence_points": [
+        "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port",
+        "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every"
+      ],
+      "source_context": "Follow Builders / @rauchg / X / @rauchg 的原始信息主要包括：20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Port；I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every",
+      "reader_takeaway": "我的判断：这条信息需要结合原始来源和后续产品事实判断，先作为趋势观察样本记录。",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    },
+    {
+      "id": "fcfa1a6904ca1dff",
+      "date": "2026-12-30",
+      "title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "title_zh": "Podcasts / Interviews 的模型/产品能力有新变化",
+      "summary": "Follow Builders 收录了 Latent Space 的一期播客：The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram。转录摘要线索：Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's...",
+      "company": "Podcasts / Interviews",
+      "product": "Latent Space",
+      "category": "模型更新",
+      "tags": [
+        "Builder 访谈",
+        "Podcast",
+        "模型更新",
+        "产品功能"
+      ],
+      "importance": "Medium",
+      "credibility": "media",
+      "source_name": "Follow Builders / Latent Space",
+      "source_url": "https://www.youtube.com/@LatentSpacePod",
+      "published_at": "2026-12-30T05:57:06+08:00",
+      "fetched_at": "2026-12-30T15:36:44.277471+08:00",
+      "raw_text": "Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped. And that's basically the, uh, API version of OpenAI Skydive, which is a really mind-blowing way of interacting with your computer live with your voice and just doing computer use all at the same time. And I've basically been struggling in my entire Late in Space and AIE work to try to accurately cover multimodality. People usually have a multimodality track in their conferences, and mostly I've stopped. I, I had one in 2024. Really, people have just, like, really different things when they mean multimodality. They, they mean voice, they mean image gen, they mean, uh, world models sometimes, um, and they mean all sorts of different things. And actually, those problems are quite different usually. I feel like the return of multimodality is here [laughs] because Astra now has native video and audio encoders. Uh, for a long time Gemini was the only frontier model that had native video understanding, still underrated for doing things like editing this video podcast. And I just think, like, this, this sort of real-time multimodal interaction AI race is on now, uh, in a, in a way that was very, very not on at, let's say, at the start of this year. And I think that's a really good thing. Um, the world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time. And to see this swing back towards system one, towards live interaction real time is very promising. There are trade-offs. Um, I didn't know until I read the fine print, and maybe some of you don't know, that OpenAI Skydive is actually a GPT 6.1 tera model. Uh, so you are running a dumber model, but usually if you're watching the screen and just telling your computer what to do, probably you don't need a super smart model. Would it be nice? Yeah, it would be. We've done episodes on computer use. Uh, definitely check out our Dev Day episode with Ari Weinstein, uh, who eventually ended up leading OpenAI Skydive. So, uh, we'll link it in the description here. Uh, but today's guest is Quinla Cramer, who we've known for a long time, and he's been a big supporter of AIE, uh, and now Late in Space with, uh, Daily. There's a super interesting story here, and super timely story here because they just got acquired by Deepgram. Deepgram, who sponsored the podcast before, but this is, uh, a separate episode. And, um, we find a lot of interesting s- uh, overlaps in the...",
+      "is_manual_input": false,
+      "is_duplicate": false,
+      "duplicate_of": "",
+      "is_verified": true,
+      "needs_follow_up": false,
+      "analysis": "初步判断：Agent 相关讨论正在从“模型能不能做”转向“如何嵌入个人和企业工作流”。",
+      "why_it_matters": "这类 builder 动态能更早反映 Agent 工具从演示走向日常工作流的真实用法。",
+      "action_suggestion": "优先听这期访谈或检索转录，提炼 builder 对产品、商业化和 Agent 工作流的原始判断。",
+      "secondary_sources": [],
+      "multi_source": false,
+      "source_platform": "follow-builders",
+      "source_kind": "podcast",
+      "original_title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "core_viewpoint": "核心信号是模型能力继续被包装进用户可感知的产品入口。",
+      "evidence_points": [
+        "We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.",
+        "And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
+        "Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks.",
+        "Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped."
+      ],
+      "source_context": "Follow Builders / Latent Space 的原始信息主要包括：We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do.；And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
+      "reader_takeaway": "我的判断：先确认它是否有明确产品入口、价格/限制和可复现实例，再判断影响。",
+      "uncertainty_note": "这条信息可追溯到原始 builder / 媒体来源，但不等同于公司官方确认。"
+    }
+  ],
+  "duplicates": [],
+  "failures": [],
+  "stats": {
+    "total_events": 5,
+    "manual_events": 0,
+    "duplicates": 0,
+    "verified_events": 5,
+    "needs_follow_up": 0,
+    "source_failures": 0,
+    "manual_files": [],
+    "generated_at": "2026-12-30T15:36:44.288464+08:00"
+  }
+}
